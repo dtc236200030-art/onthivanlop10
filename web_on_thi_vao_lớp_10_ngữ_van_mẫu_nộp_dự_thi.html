@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ôn thi vào lớp 10 - Môn Ngữ văn</title>
+  <style>
+    :root{--accent:#1769aa;--muted:#666}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.5;margin:0;color:#222}
+    header{background:linear-gradient(90deg,var(--accent),#2b9bd3);color:#fff;padding:28px 18px}
+    .container{max-width:1000px;margin:18px auto;padding:0 18px}
+    h1{margin:0;font-size:24px}
+    .lead{margin-top:6px;opacity:.95}
+    nav{margin-top:14px}
+    nav a{color:#fff;text-decoration:none;margin-right:12px;font-weight:600}
+    section.card{background:#fff;border-radius:10px;padding:18px;margin:16px 0;box-shadow:0 6px 20px rgba(0,0,0,.06)}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    @media(max-width:900px){.grid{grid-template-columns:1fr}}
+    .lesson-list li{margin:8px 0}
+    .tag{display:inline-block;background:#eef6fb;color:var(--accent);padding:6px 10px;border-radius:20px;font-weight:600}
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none}
+    .small{font-size:13px;color:var(--muted)}
+    /* chatbox */
+    .chat{border:1px solid #e3e6ea;border-radius:8px;padding:8px;height:320px;display:flex;flex-direction:column}
+    .chat-messages{flex:1;overflow:auto;padding:8px}
+    .chat-input{display:flex;margin-top:8px}
+    .chat-input input{flex:1;padding:8px;border-radius:8px;border:1px solid #ddd}
+    .chat-input button{margin-left:8px;padding:8px 10px;border-radius:8px;border:0;background:var(--accent);color:#fff}
+    /* test list */
+    .tests li{margin:8px 0;padding:8px;border-radius:8px;background:#fafafa}
+    footer{padding:18px;text-align:center;color:#666;font-size:14px}
+    code{background:#f4f6f8;padding:2px 6px;border-radius:4px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Ôn thi vào lớp 10 - Môn Ngữ văn</h1>
+      <p class="lead">Bộ tài nguyên ôn tập: lý thuyết, bài tập đọc-hiểu, luyện viết, kho đề theo địa phương, kiểm tra thử và chatbox hỗ trợ học sinh.</p>
+      <nav>
+        <a href="#home">Trang chủ</a>
+        <a href="#lessons">Bài học</a>
+        <a href="#bank">Kho đề</a>
+        <a href="#mock">Kiểm tra thử</a>
+        <a href="#chat">Hỏi đáp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="card">
+      <h2>Giới thiệu</h2>
+      <p>Đây là website mẫu dùng để dự thi (theo thông báo dự thi đã cung cấp). Mục tiêu: <strong>hỗ trợ học sinh lớp 9 ôn thi tuyển sinh vào lớp 10</strong> môn Ngữ văn với các chức năng dễ dùng cho giáo viên và học sinh: tài liệu lý thuyết ngắn gọn, hướng dẫn đọc-hiểu, hướng dẫn kỹ năng viết đoạn và bài nghị luận, kho đề thử theo địa phương (Thái Nguyên, Hà Nội...), bài kiểm tra thử có chấm nhanh và chatbox hỏi đáp.</p>
+      <p class="small">Ghi chú: đây là mẫu web tĩnh để nộp hồ sơ dự thi; khi triển khai thực tế cần thêm phần backend (lưu trữ đề, chấm tự động, đăng nhập học sinh).</p>
+    </section>
+
+    <div class="grid">
+      <div>
+        <section id="lessons" class="card">
+          <h2>Bài học lý thuyết</h2>
+          <p class="small">Các chuyên đề ngắn, dễ nhớ, kèm ví dụ minh họa.</p>
+
+          <article>
+            <h3>1. Hướng dẫn đọc - hiểu (Kỹ thuật tiếp cận đề)</h3>
+            <ol class="lesson-list">
+              <li><strong>Bước 1:</strong> Đọc toàn văn, xác định thể loại, tác giả, hoàn cảnh sáng tác.</li>
+              <li><strong>Bước 2:</strong> Gạch ý chính cho từng đoạn, tìm luận điểm và luận cứ.</li>
+              <li><strong>Bước 3:</strong> Trả lời câu hỏi ngắn: nội dung, phương thức biểu đạt, biện pháp tu từ.</li>
+            </ol>
+            <p class="small">Ví dụ: phân tích đoạn thơ/đoạn văn — ghi bố cục, nhắc lại luận điểm, dẫn chứng, kết luận.</p>
+          </article>
+
+          <article>
+            <h3>2. Luyện viết: đoạn văn nghị luận (45-80 chữ -> đoạn; 200-350 chữ -> bài)</h3>
+            <p>Khung trình bày: Mở bài ngắn - Triển khai (luận điểm + luận cứ) - Bài học/đánh giá - Kết luận.</p>
+            <p><strong>Mẹo:</strong> Luôn có ví dụ, so sánh, dẫn chứng cụ thể; tránh lập luận chung chung. Dùng câu chủ đề rõ ràng.</p>
+          </article>
+
+          <article>
+            <h3>3. Kỹ năng làm bài tự luận trong thời gian giới hạn</h3>
+            <ul>
+              <li>Lập dàn ý nhanh (5-7 phút)</li>
+              <li>Viết thân bài theo 2-3 luận điểm, mỗi luận điểm 1 đoạn nhỏ</li>
+              <li>Kiểm tra chính tả, dấu câu, thay đổi từ ngữ để tránh lỗi mạch lạc</li>
+            </ul>
+          </article>
+
+          <p><a class="btn" href="#mock" onclick="location.hash='mock'">Làm kiểm tra thử ngay</a></p>
+        </section>
+
+        <section id="bank" class="card">
+          <h2>Kho đề &amp; Đề mẫu theo địa phương</h2>
+          <p class="small">Tập hợp đề thi tuyển vào lớp 10 lấy mẫu theo các tỉnh thành — giúp học sinh làm quen dạng đề.</p>
+          <ul class="tests">
+            <li>
+              <strong>Đề mẫu - Thái Nguyên (ví dụ):</strong>
+              <p class="small">Đề yêu cầu: đọc hiểu 1 đoạn văn, 2 câu hỏi ngắn; nghị luận xã hội 200 chữ về chủ đề "Ý nghĩa của lòng biết ơn".</p>
+              <button class="btn" onclick="loadExample('thai-nguyen')">Mở đề</button>
+            </li>
+            <li>
+              <strong>Đề mẫu - Hà Nội (ví dụ):</strong>
+              <p class="small">Đề: phân tích đoạn trích văn học, phần nghị luận văn học 350 chữ về tác phẩm và giá trị văn học.</p>
+              <button class="btn" onclick="loadExample('ha-noi')">Mở đề</button>
+            </li>
+          </ul>
+
+          <div id="example-area" style="margin-top:12px"></div>
+        </section>
+
+        <section id="mock" class="card">
+          <h2>Kiểm tra thử (luyện thi)</h2>
+          <p class="small">Tạo bài kiểm tra nhanh: chọn cấu trúc (Đọc-hiểu + Nghị luận) — thời gian, chấm điểm bằng thang điểm đơn giản.</p>
+          <div>
+            <label>Chọn đề mẫu: </label>
+            <select id="mock-select">
+              <option value="thai-nguyen">Thái Nguyên - mẫu</option>
+              <option value="ha-noi">Hà Nội - mẫu</option>
+            </select>
+            <button class="btn" onclick="startMock()">Bắt đầu</button>
+          </div>
+
+          <div id="mock-area" style="margin-top:12px"></div>
+        </section>
+
+      </div>
+
+      <aside>
+        <section class="card" id="chat">
+          <h3>Chatbox hỏi đáp</h3>
+          <div class="chat" id="chatbox">
+            <div class="chat-messages" id="chat-messages"></div>
+            <div class="chat-input">
+              <input id="chat-input" placeholder="Gõ câu hỏi... Ví dụ: 'Làm sao viết mở bài cho chủ đề tình bạn?'" />
+              <button onclick="sendChat()">Gửi</button>
+            </div>
+          </div>
+          <p class="small">Ghi chú: chatbox này là bản demo — lưu trữ cục bộ trên trình duyệt.</p>
+        </section>
+
+        <section class="card">
+          <h3>Tài liệu nhanh</h3>
+          <ul>
+            <li>Checklist ôn tập 30 ngày</li>
+            <li>Mẫu dàn ý nghị luận xã hội</li>
+            <li>Mẫu dàn ý nghị luận văn học</li>
+          </ul>
+          <p class="small">Bạn có thể xuất báo cáo tóm tắt công trình để nộp dự thi (mẫu báo cáo tóm tắt có thể đính kèm khi có backend).</p>
+        </section>
+
+      </aside>
+    </div>
+
+    <section class="card">
+      <h2>Gợi ý nội dung gửi kèm hồ sơ dự thi</h2>
+      <p>Nếu bạn nộp web này tham dự cuộc thi (theo Thông báo), phần hồ sơ có thể gồm:</p>
+      <ol>
+        <li>Phiếu đăng ký (mẫu)</li>
+        <li>Báo cáo tóm tắt: Mục tiêu, Phạm vi ứng dụng, Tính sáng tạo, Kết quả thử nghiệm (số học sinh tham gia thử nghiệm tại trường), Tài liệu tham khảo.</li>
+        <li>Tài liệu minh chứng: ảnh chụp hoạt động ôn tập tại trường, xác nhận của nhà trường.</li>
+      </ol>
+      <p class="small">(Các mẫu biểu theo Thể lệ cuộc thi có thể được đính kèm riêng).</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">&copy; 2025 Mẫu Web Ôn thi - Tác giả: (Tên bạn) • Liên hệ: email@example.com</div>
+  </footer>
+
+  <script>
+    // Example content for đề mẫu
+    const examples = {
+      'thai-nguyen': `\n<h4>Đề mẫu - Thái Nguyên (ví dụ)</h4>\n<p><strong>Đọc hiểu:</strong> Đọc đoạn trích sau và trả lời 2 câu hỏi ngắn.</p>\n<pre>Đoạn trích mô phỏng: "Ai yêu tổ quốc hơn tôi"... (đoạn ngắn)</pre>\n<p><strong>Nghị luận xã hội (200 chữ):</strong> Hãy trình bày suy nghĩ của em về ý nghĩa của lòng biết ơn trong cuộc sống.</p>\n`,
+      'ha-noi': `\n<h4>Đề mẫu - Hà Nội (ví dụ)</h4>\n<p><strong>Phân tích văn học:</strong> Phân tích giá trị nghệ thuật của đoạn trích và nêu cảm nhận về nhân vật chính.</p>\n<p><strong>Nghị luận văn học (350 chữ):</strong> Phân tích tình huống truyện/nhân vật để làm rõ tư tưởng của tác phẩm.</p>\n`
+    }
+
+    function loadExample(key){
+      document.getElementById('example-area').innerHTML = examples[key] || '<p>Không có đề mẫu</p>';
+      location.hash = 'bank';
+    }
+
+    // Simple mock test runner (demo)
+    function startMock(){
+      const sel = document.getElementById('mock-select').value;
+      const area = document.getElementById('mock-area');
+      area.innerHTML = `\n        <div style="padding:12px;border-radius:8px;background:#fff;border:1px solid #eee">\n          <h4>Bài kiểm tra thử: ${sel}</h4>\n          <p>Thời gian làm: 60 phút. Hãy viết phần nghị luận (200-350 chữ). Sau khi nộp sẽ có gợi ý chấm điểm.</p>\n          <textarea id=\"mock-answer\" style=\"width:100%;height:160px;padding:8px;border-radius:8px;border:1px solid #ddd\" placeholder=\"Viết bài ở đây...\"></textarea>\n          <div style=\"margin-top:8px\">\n            <button class=\"btn\" onclick=\"gradeMock()\">Nộp và chấm thử</button>\n            <button style=\"margin-left:8px;" onclick=\"document.getElementById('mock-answer').value=''\">Xóa</button>\n          </div>\n          <div id=\"mock-result\" style=\"margin-top:12px\"></div>\n        </div>\n      `;
+    }
+
+    function gradeMock(){
+      const text = document.getElementById('mock-answer').value.trim();
+      const result = document.getElementById('mock-result');
+      if(!text){result.innerHTML='<p class="small">Vui lòng viết bài trước khi nộp.</p>';return}
+      // Simple heuristic grading: độ dài, có luận điểm, có từ nối
+      const len = text.length;
+      let score = 0;
+      if(len > 180) score += 4; else if(len > 120) score += 3; else score +=1;
+      const transitions = /vì|bởi|nhưng|tuy nhiên|do đó|vì vậy|như vậy/i.test(text);
+      if(transitions) score += 3;
+      const evidence = /ví dụ|chẳng hạn|theo em|như|ta thấy/i.test(text);
+      if(evidence) score += 3;
+      const spellingIssues = /\bthì\b/.test(text) ? 0:0; // placeholder
+      const total = Math.min(10,score);
+      result.innerHTML = `<p><strong>Gợi ý điểm (thang 10):</strong> ${total}/10</p><p class=\"small\">Nhận xét: ${len} ký tự. ${transitions? 'Có liên kết luận điểm tốt.':'Cần thêm liên kết luận điểm.'} ${evidence? 'Có dẫn chứng/ví dụ.':'Nên thêm ví dụ cụ thể.'}</p>`;
+    }
+
+    // Simple chatbox using localStorage
+    function loadChat(){
+      const messages = JSON.parse(localStorage.getItem('chat-messages')||'[]');
+      const box = document.getElementById('chat-messages');
+      box.innerHTML = '';
+      messages.forEach(m=>{
+        const el = document.createElement('div');
+        el.style.margin='8px 0';
+        el.innerHTML = `<div style=\"font-size:13px;color:#555;\"><strong>${m.from}</strong> <span style=\"color:#999;font-size:12px;margin-left:6px\">${new Date(m.at).toLocaleString()}</span></div><div style=\"background:#f6f9fc;padding:8px;border-radius:8px;margin-top:4px\">${escapeHtml(m.text)}</div>`;
+        box.appendChild(el);
+      });
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function sendChat(){
+      const input = document.getElementById('chat-input');
+      const text = input.value.trim();
+      if(!text) return;
+      const messages = JSON.parse(localStorage.getItem('chat-messages')||'[]');
+      messages.push({from:'Học sinh',text,at:Date.now()});
+      // Auto-reply (demo)
+      messages.push({from:'Hệ thống',text:'Cảm ơn câu hỏi. Giáo viên sẽ trả lời sớm. Gợi ý: hãy ghi rõ đề bài và phần em đã làm.',at:Date.now()});
+      localStorage.setItem('chat-messages',JSON.stringify(messages));
+      input.value='';
+      loadChat();
+    }
+
+    function escapeHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+
+    // init
+    document.addEventListener('DOMContentLoaded',()=>{
+      loadChat();
+      // If user clicked open example via hash
+      if(location.hash.includes('thai')) loadExample('thai-nguyen');
+      if(location.hash.includes('ha-noi')) loadExample('ha-noi');
+    });
+  </script>
+</body>
+</html>
